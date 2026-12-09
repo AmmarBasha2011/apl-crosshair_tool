@@ -1,20 +1,20 @@
 {
-  "name": "crosshair_tool",
-  "package": "crosshair-tool",
-  "version": "1.0.0",
-  "title": "مكتبة crosshair_tool — مكتبة build للغة APL للغة APL",
-  "description": "مكتبة build للغة APL. كلمات عربية للغة APL تلف حزمة build.",
-  "entry": "crosshair_tool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "crosshair-tool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "crosshair_tool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-crosshair_tool"
+ "name": "crosshair_tool",
+ "package": "crosshair-tool",
+ "version": "1.0.0",
+ "title": "مكتبة crosshair_tool للغة APL",
+ "description": "مكتبة build للغة APL. كلمات عربية للغة APL تلف حزمة build.",
+ "entry": "crosshair_tool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "crosshair-tool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "crosshair_tool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-crosshair_tool"
 }
